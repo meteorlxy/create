@@ -10,6 +10,7 @@ export default meteorlxy({
       files: ['**/*.mts'],
       rules: {
         'no-console': 'off',
+        'unicorn/no-await-in-promise-methods': 'off',
       },
     },
   ],
